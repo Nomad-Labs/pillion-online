@@ -105,15 +105,32 @@ export default function Home() {
       {/* Hero */}
       <section
         className="relative overflow-hidden"
-        style={{ backgroundColor: colors.cloud }}
+        // style={{ backgroundColor: colors.cloud }}
       >
-        {/* soft gradient wash */}
         <div
+          className="hidden sm:block absolute h-full w-full"
+          style={{
+            backgroundImage: `url(/bg-pc.png)`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            opacity: "0.7",
+          }}
+        />
+        <div
+          className="block sm:hidden absolute h-full w-full"
+          style={{
+            backgroundImage: `url(/bg-mobile.png)`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            opacity: "0.7",
+          }}
+        />
+        {/* <div
           className="absolute inset-0"
           style={{
             background: `radial-gradient(70% 90% at 50% 0%, ${colors.primaryLight}99 0%, transparent 65%)`,
           }}
-        />
+        /> */}
 
         <div className="relative mx-auto max-w-5xl px-5 py-24 sm:py-32">
           <div className="flex flex-col items-center text-center">
